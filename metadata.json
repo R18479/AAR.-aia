@@ -1,0 +1,6 @@
+{
+  "name": "RETAIL HUD // ANALYTICS AI",
+  "description": "Leitor e interpretador inteligente de dashboards e planilhas operacionais para gestão de supermercados e atacarejo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
